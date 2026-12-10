@@ -33,7 +33,7 @@ Uma pequena loja virtual desenvolvida com **HTML, CSS e JavaScript**, com funcio
 
 1. Clone este repositório:
    ```bash
-   git clone URL_DO_REPOSITORIO
+   git clone https://github.com/JosemarTorres/project-quicklist.git
    ```
 2. Abra a pasta do projeto.
 3. Execute o arquivo `index.html` no navegador.
